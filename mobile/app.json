@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Cup Predictor",
+    "slug": "stanley-cup-predictor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "cup-predictor",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0e1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dayyan.cuppredictor"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0e1a"
+      },
+      "package": "com.dayyan.cuppredictor"
+    },
+    "plugins": ["expo-router"]
+  }
+}
